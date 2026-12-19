@@ -1,20 +1,16 @@
-# Process Pending
+<p align="center"><img src="https://raw.githubusercontent.com/Process-Pending/.github/main/profile/banner.jpg" alt="Process Pending" width="650"></p>
 
-**Good things are processing.**
+<h3 align="center">Build • Automate • Create • Play</h3>
+<p align="center">Independent software, practical automation and creative technology.</p>
+<p align="center"><a href="https://processpending.co.uk">processpending.co.uk</a></p>
 
-Independent software, practical automation and creative technology.
-
-We build tools that make everyday tasks easier, explore what AI can do, and make gaming a little more interesting.
-
-### What we build
+## What we build
 
 - Open-source applications and utilities
 - AI-powered tools and automation
 - Discord bots and community tools
 - Gaming add-ons and integrations
 
-Our projects will include both free and premium products. Licensing and availability will be explained in each project's repository.
+Our projects include free and premium products. Licensing and availability are explained in each project's repository.
 
-**Status:** In development.
-
-[processpending.co.uk](https://processpending.co.uk)
+**Status:** In development. Good things are processing.

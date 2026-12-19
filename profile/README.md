@@ -1,4 +1,5 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Process-Pending/.github/main/profile/banner.jpg" alt="Process Pending" width="650"></p>
+<h1 align="center">Process Pending</h1>
+<p align="center"><img src="https://github.com/Process-Pending/.github/blob/main/profile/banner.jpg?raw=true" alt="Process Pending" width="650"></p>
 
 <h3 align="center">Build • Automate • Create • Play</h3>
 <p align="center">Independent software, practical automation and creative technology.</p>
